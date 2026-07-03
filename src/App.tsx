@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import { 
   Send, Trash2, Sparkles, Cpu, Activity, Zap, Menu, X, Rocket, Globe, Wrench, ChevronRight, HelpCircle, BookOpen, GraduationCap,
-  Radio, FileText, CheckCircle2, ShieldAlert, Code2, RefreshCw, Copy, Check, Info, ArrowUpRight, Search, Filter
+  Radio, FileText, CheckCircle2, ShieldAlert, Code2, RefreshCw, Copy, Check, Info, ArrowUpRight, Search, Filter, HardHat
 } from "lucide-react";
 import { Message } from "./types";
 import { GLOSSARY_TERMS, GlossaryTerm } from "./glossaryData";
@@ -421,7 +421,7 @@ export default function App() {
     {
       title: "Bridges & Structures",
       prompt: "How do suspension bridges balance tension and compression?",
-      icon: <Globe className="w-4 h-4 text-usc-gold" />,
+      icon: <HardHat className="w-4 h-4 text-usc-gold" />,
       tag: "Civil/Earthquake"
     },
     {
@@ -511,7 +511,7 @@ export default function App() {
                 Filter by Engineering Domain
               </span>
               <div className="flex flex-wrap gap-1">
-                {["All", "Bio-circuits", "BCI", "Biosensors", "Microchips", "USC Viterbi"].map((field) => (
+                {["All", "Bio-circuits", "BCI", "Biosensors", "Microchips", "USC Viterbi", "Civil Engineering"].map((field) => (
                   <button
                     key={field}
                     onClick={() => setSelectedGlossaryField(field)}

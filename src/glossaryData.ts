@@ -1,7 +1,7 @@
 export interface GlossaryTerm {
   term: string;
   definition: string;
-  field: "Bio-circuits" | "BCI" | "Biosensors" | "Microchips" | "USC Viterbi";
+  field: "Bio-circuits" | "BCI" | "Biosensors" | "Microchips" | "USC Viterbi" | "Civil Engineering";
   relatedTerms?: string[];
   technicalLevel: "Beginner" | "Intermediate" | "Advanced";
 }
@@ -138,6 +138,41 @@ export const GLOSSARY_TERMS: GlossaryTerm[] = [
     definition: "A classic high-density microelectrode array consisting of up to 100 tiny silicon needles tipped with bio-compatible platinum or gold. It is surgically implanted into the cortex to record high-fidelity action potentials from individual neighboring neurons.",
     field: "BCI",
     relatedTerms: ["Action Potential", "Motor Cortex", "Neural Decoding"],
+    technicalLevel: "Advanced"
+  },
+  {
+    term: "Tuned Mass Damper (TMD)",
+    definition: "A massive, heavy steel sphere or concrete block suspended inside skyscrapers using high-tension cables and pistons. During earthquakes or high-wind forces, the damper swings out of phase with the building's sway, absorbing and dissipating kinetic energy to prevent structural collapse.",
+    field: "Civil Engineering",
+    relatedTerms: ["Seismic Base Isolation", "Truss Structure"],
+    technicalLevel: "Intermediate"
+  },
+  {
+    term: "Seismic Base Isolation",
+    definition: "An earthquake engineering technology that decouples a superstructure from its shaking foundation. By sitting the building on flexible pads made of alternating layers of rubber, steel, and a heavy lead core, seismic energy is absorbed as shearing motion rather than cracking force.",
+    field: "Civil Engineering",
+    relatedTerms: ["Tuned Mass Damper (TMD)", "Soil Liquefaction"],
+    technicalLevel: "Advanced"
+  },
+  {
+    term: "Prestressed Concrete",
+    definition: "A high-performance structural material where steel tendons or rebar inside concrete are tensioned (stretched tight) before or after casting. This places the concrete under constant compressive stress, dramatically boosting its ability to resist heavy bending and pulling loads.",
+    field: "Civil Engineering",
+    relatedTerms: ["Truss Structure", "Tuned Mass Damper (TMD)"],
+    technicalLevel: "Intermediate"
+  },
+  {
+    term: "Truss Structure",
+    definition: "An assembly of straight structural members arranged in rigid triangles. Because triangles cannot be easily distorted, a truss transfers heavy external roadway or roof loads into purely axial tension (pulling) and compression (squeezing) forces.",
+    field: "Civil Engineering",
+    relatedTerms: ["Prestressed Concrete", "Tuned Mass Damper (TMD)"],
+    technicalLevel: "Beginner"
+  },
+  {
+    term: "Soil Liquefaction",
+    definition: "A hazardous physical state where water-saturated sandy soil temporarily behaves like a thick liquid rather than a solid during violent earthquake vibrations. This loss of shear strength causes heavy structures to sink, slide, or tilt catastrophically.",
+    field: "Civil Engineering",
+    relatedTerms: ["Seismic Base Isolation"],
     technicalLevel: "Advanced"
   }
 ];

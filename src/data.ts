@@ -40,6 +40,16 @@ export const ENGINEERING_TOPICS: Topic[] = [
     analogyContent: "A transistor is the absolute basic building block of all electrical devices. Think of a computer chip as a massive city with billions of rivers. At every river crossing, there is a miniature drawbridge. When the bridge is open, cars (electrons) can't cross—that is a '0'. When the bridge is lowered, cars speed across—that is a '1'. By raising and lowering these gold-tinted drawbridges billions of times a second, we can compute USC math, run video games, and process bionic sensor data!",
     technicalDetails: "Field-Effect Transistors (FETs) act as solid-state switches. Applying voltage to the gate electrode creates an electric field that opens or closes a conducting channel between the source and drain terminals, regulating current flow at sub-10-nanometer dimensions.",
     samplePrompt: "Explain how transistors are used in neuro-amplifiers to boost tiny brain signals!"
+  },
+  {
+    id: "bridges-seismic",
+    title: "Bridges & Seismic Structures",
+    subtitle: "Countering structural bending and earthquake dynamics",
+    icon: "HardHat",
+    analogyTitle: "The Trojan Tug-of-War and Coliseum Stands",
+    analogyContent: "Think of structural forces as experiences on campus: Tension is a intense Trojan Tug-of-War game, pulling the rope incredibly tight from both ends. Compression is like sitting on the heavy concrete steps of the USC Coliseum, where your body weight squeezes the structure down against the solid foundation of the earth. In earthquakes, buildings sway like a tall tree in a storm; we hang a massive gold pendulum (Tuned Mass Damper) inside skyscrapers to swing in the opposite direction, canceling the sway and keeping the building safely standing!",
+    technicalDetails: "Civil and structural engineers balance tension and compression forces to achieve static equilibrium ($F = 0, M = 0$). In seismic zones, structures are protected using base isolation systems (rubber-steel shear bearings) and Tuned Mass Dampers (suspended pendulums) to shift the structure's natural frequency away from destructive ground motion frequencies.",
+    samplePrompt: "How do civil engineers use prestressed concrete and tuned mass dampers to design earthquake-safe skyscrapers?"
   }
 ];
 
@@ -58,5 +68,10 @@ export const USC_FACTS = [
     title: "The Father of DNA Computing",
     content: "In 1994, USC Professor Leonard Adleman created the entire field of DNA Computing, proving that biological molecules can solve complex mathematical problems just like silicon microchips!",
     icon: "Binary"
+  },
+  {
+    title: "Seismic Engineering & The Coliseum",
+    content: "USC's Department of Civil and Environmental Engineering is home to world-renowned seismic researchers who have helped analyze and upgrade the historic Los Angeles Memorial Coliseum's columns to withstand major earthquake faults!",
+    icon: "HardHat"
   }
 ];
