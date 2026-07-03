@@ -1,0 +1,6 @@
+{
+  "name": "TommyBot",
+  "description": "An expert AI Engineering Mentor covering all engineering disciplines, offering balanced responses with intuitive analogies and technical breakdowns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
